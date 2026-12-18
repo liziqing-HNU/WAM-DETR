@@ -1,0 +1,20 @@
+WAM-DETR
+
+Unless otherwise indicated, the original WAM-DETR source code in this
+repository is licensed under the Creative Commons Attribution-NonCommercial
+4.0 International License (CC BY-NC 4.0).
+
+License terms:
+https://creativecommons.org/licenses/by-nc/4.0/legalcode.en
+
+Suggested attribution:
+WAM-DETR contributors, https://github.com/liziqing-HNU/WAM-DETR
+
+For commercial licensing inquiries, please contact the copyright holders
+through the project maintainers.
+
+Third-party code, including code from MaskDINO and Detectron2, remains
+under its respective original license. In files containing third-party
+code, CC BY-NC 4.0 applies only to the original WAM-DETR contributions.
+
+This notice does not grant rights to datasets and satellite imagery. See the separate terms accompanying those materials.
