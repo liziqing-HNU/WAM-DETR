@@ -10,8 +10,7 @@
 </p>
 
 <p align="center">
-  <!-- TODO: project page link -->
-  <a href="#"><img src="https://img.shields.io/badge/Project%20page-coming%20soon-0A7EA4" alt="Project page"></a>
+  <a href="https://liziqing-hnu.github.io/WAM-DETR/"><img src="https://img.shields.io/badge/Project%20page-Live-0A7EA4" alt="Project page"></a>
   <a href="#citation"><img src="https://img.shields.io/badge/Paper-coming%20soon-lightgrey" alt="Paper"></a>
   <a href="#cm3d-dataset"><img src="https://img.shields.io/badge/Dataset-CM3D-orange" alt="CM3D"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey" alt="CC BY-NC 4.0"></a>
@@ -30,8 +29,8 @@ building instance rather than per pixel.
 
 ## News
 
-- **2026-12** &nbsp; Repository created.
-- **coming soon** &nbsp; Project page and the CM3D miniset.
+- **2026-12** &nbsp; Repository created and [project page](https://liziqing-hnu.github.io/WAM-DETR/) launched.
+- **coming soon** &nbsp; CM3D miniset.
 - **after acceptance** &nbsp; Code and the full CM3D dataset.
 
 ## Architecture
